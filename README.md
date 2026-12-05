@@ -37,17 +37,7 @@ For the full xFFT/yFull configuration used with a latent grid of
 python scripts/build_xfft_yfull_prior.py \
   --input /path/to/latent_nmc_errors.npy \
   --output /path/to/xfft_yfull_prior.pt \
-  --shrinkage 0.0 \
-  --num-coupled-kx 33 \
-  --eps 1e-5 \
-  --dtype complex64
 ```
-
-The script applies an orthonormal Fourier transform along the zonal dimension
-and estimates a meridional covariance matrix for each latent channel and zonal
-wavenumber. Setting `--num-coupled-kx` to `W//2 + 1` retains the full
-meridional covariance at every zonal wavenumber. Setting `--shrinkage 0.0`
-retains the estimated off-diagonal covariance without shrinkage.
 
 
 ## Assimilation interface
